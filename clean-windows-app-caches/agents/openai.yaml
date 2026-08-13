@@ -1,0 +1,4 @@
+interface:
+  display_name: "清理 Windows 应用缓存"
+  short_description: "安全预览并清理 Windows 中可重建的应用及更新缓存"
+  default_prompt: "Use $clean-windows-app-caches to preview and safely clean rebuildable Windows app caches."
